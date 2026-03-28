@@ -1,0 +1,584 @@
+/* Service Detail Page Styles */
+
+/* Breadcrumb */
+.breadcrumb {
+    margin-bottom: 20px;
+    font-size: 14px;
+    color: #64748b;
+}
+
+.breadcrumb a {
+    color: #007BFF;
+    text-decoration: none;
+}
+
+.breadcrumb a:hover {
+    text-decoration: underline;
+}
+
+.breadcrumb span {
+    color: #1e293b;
+}
+
+/* Success Message */
+.success-message {
+    background: #dcfce7;
+    border: 2px solid #28A745;
+    padding: 15px 20px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    color: #166534;
+    font-weight: 500;
+}
+
+/* Error Message */
+.error-message {
+    background: #fee2e2;
+    border: 2px solid #ef4444;
+    padding: 15px 20px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    color: #991b1b;
+    font-weight: 500;
+}
+
+/* Warning Banner */
+.warning-banner {
+    background: #fef3c7;
+    border: 2px solid #FFD700;
+    padding: 15px 20px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    color: #92400e;
+    font-weight: 500;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.warning-banner a {
+    color: #92400e;
+    font-weight: 600;
+    text-decoration: underline;
+}
+
+/* Error Page */
+.error-page {
+    text-align: center;
+    padding: 60px 20px;
+    background: #f8fafc;
+    border-radius: 12px;
+    border: 2px dashed #e2e8f0;
+}
+
+.error-icon {
+    font-size: 60px;
+    margin-bottom: 20px;
+}
+
+.error-page h1 {
+    font-size: 24px;
+    color: #1e293b;
+    margin: 0 0 10px 0;
+}
+
+.error-page p {
+    color: #64748b;
+    margin: 0 0 25px 0;
+}
+
+.btn-primary {
+    display: inline-block;
+    padding: 12px 25px;
+    background: #007BFF;
+    color: #0f172a;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: background 0.2s;
+}
+
+.btn-primary:hover {
+    background: #0056b3;
+}
+
+/* Two-Column Layout */
+.service-detail-layout {
+    display: grid;
+    grid-template-columns: 65% 35%;
+    gap: 30px;
+    align-items: start;
+}
+
+/* Left Column: Service Main */
+.service-main {
+    min-width: 0; /* Prevent overflow */
+}
+
+/* Image Gallery */
+.image-gallery {
+    margin-bottom: 25px;
+}
+
+/* Main Image: Large display (width: 100%, max-height: 500px) */
+.main-image-container {
+    position: relative;
+    width: 100%;
+    max-height: 500px;
+    height: 500px;
+    background: #f1f5f9;
+    border-radius: 8px;
+    overflow: hidden;
+    margin-bottom: 15px;
+}
+
+.main-image {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    transition: opacity 0.3s;
+}
+
+.main-image.active,
+.main-image:target {
+    opacity: 1;
+    z-index: 1;
+}
+
+/* When a thumbnail is clicked, show that image */
+.main-image:target ~ .main-image.active {
+    opacity: 0;
+    z-index: 0;
+}
+
+.main-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.featured-badge {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    background: #FFD700;
+    color: #ffffff;
+    font-size: 12px;
+    font-weight: 600;
+    padding: 6px 12px;
+    border-radius: 4px;
+    z-index: 10;
+}
+
+/* Thumbnails: Horizontal row below main image */
+.image-thumbnails {
+    display: flex;
+    gap: 10px;
+}
+
+/* Each thumbnail: 100px × 75px, border-radius: 4px */
+.thumbnail {
+    width: 100px;
+    height: 75px;
+    border-radius: 4px;
+    overflow: hidden;
+    border: 2px solid transparent;
+    cursor: pointer;
+    transition: border-color 0.2s;
+}
+
+/* Active thumbnail: Border-color: #007BFF */
+.thumbnail:hover,
+.thumbnail.active,
+.thumbnail:target {
+    border-color: #007BFF;
+}
+
+.thumbnail img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Service Title */
+.service-title {
+    font-size: 28px;
+    font-weight: 700;
+    color: #1e293b;
+    margin: 0 0 15px 0;
+    line-height: 1.3;
+}
+
+/* Category Badge (Breadcrumb)
+   - Format: "Category > Subcategory"
+   - Font-size: 14px
+   - Color: #6C757D
+   - Separator: " > " with spacing
+   - Margin-bottom: 20px
+*/
+.category-breadcrumb {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 20px;
+    font-size: 14px;
+    color: #6C757D;
+}
+
+.category-breadcrumb a {
+    color: #6C757D;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.category-breadcrumb a:hover {
+    color: #007BFF;
+    text-decoration: underline;
+}
+
+.category-breadcrumb .separator {
+    color: #6C757D;
+}
+
+.category-breadcrumb span:last-child {
+    color: #6C757D;
+}
+
+/* Freelancer Info Card
+   - Light background (#F8F9FA)
+   - Padding: 15px
+   - Border-radius: 8px
+   - Margin: 20px 0
+   - Layout: Profile photo (left) | Info (right)
+*/
+.freelancer-card {
+    display: flex;
+    gap: 15px;
+    padding: 15px;
+    background: #F8F9FA;
+    border: 1px solid #DEE2E6;
+    border-radius: 8px;
+    margin: 20px 0;
+}
+
+/* Profile photo: 60x60px, circular */
+.freelancer-photo img {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #ffffff;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.freelancer-info {
+    flex: 1;
+}
+
+.freelancer-name {
+    font-size: 18px;
+    font-weight: 600;
+    margin: 0 0 8px 0;
+}
+
+.freelancer-name a {
+    color: #1e293b;
+    text-decoration: none;
+}
+
+.freelancer-name a:hover {
+    color: #007BFF;
+}
+
+.freelancer-location,
+.freelancer-since {
+    font-size: 13px;
+    color: #64748b;
+    margin: 0 0 5px 0;
+}
+
+.view-profile-link {
+    display: inline-block;
+    margin-top: 8px;
+    color: #007BFF;
+    font-size: 14px;
+    font-weight: 500;
+    text-decoration: none;
+}
+
+.view-profile-link:hover {
+    text-decoration: underline;
+}
+
+/* Service Description
+   - Heading: "About This Service" (H3)
+   - Font-size: 16px
+   - Line-height: 1.6
+   - Color: #212529
+   - Max-width: 100%
+*/
+.service-description {
+    margin-bottom: 30px;
+}
+
+.service-description h3 {
+    font-size: 20px;
+    font-weight: 600;
+    color: #212529;
+    margin: 0 0 15px 0;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #007BFF;
+    display: inline-block;
+}
+
+.description-content {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #212529;
+    max-width: 100%;
+}
+
+/* Right Column: Booking Sidebar */
+.booking-sidebar {
+    position: sticky;
+    top: 20px;
+}
+
+/* Booking Card Container
+   - White background
+   - Border: 1px solid #DEE2E6
+   - Box-shadow: 0 2px 8px rgba(0,0,0,0.1)
+   - Border-radius: 8px
+   - Padding: 20px
+*/
+.booking-card {
+    background: #FFFFFF;
+    border: 1px solid #DEE2E6;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Price Display
+   - Heading: "Starting at" (small, gray)
+   - Price: Large (font-size: 32px), bold, green (#28A745)
+   - Margin-bottom: 15px
+*/
+.price-section {
+    text-align: center;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #DEE2E6;
+    margin-bottom: 15px;
+}
+
+.price-label {
+    display: block;
+    font-size: 13px;
+    color: #6C757D;
+    margin-bottom: 5px;
+}
+
+.price-value {
+    font-size: 32px;
+    font-weight: 700;
+    color: #28A745;
+}
+
+/* Info Items
+   - Delivery time: Icon + "X days"
+   - Revisions: Icon + "X included"
+   - Font-size: 14px
+   - Margin: 10px 0
+*/
+.service-details {
+    margin-bottom: 20px;
+}
+
+.detail-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 0;
+    margin: 10px 0;
+    border-bottom: 1px solid #F1F5F9;
+}
+
+.detail-item:first-child {
+    margin-top: 0;
+}
+
+.detail-item:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+}
+
+.detail-icon {
+    font-size: 18px;
+}
+
+.detail-label {
+    flex: 1;
+    font-size: 14px;
+    color: #6C757D;
+}
+
+.detail-value {
+    font-size: 14px;
+    font-weight: 600;
+    color: #212529;
+}
+
+/* Booking Actions
+   - Buttons: Full width of card
+   - Margin: 10px 0
+   - Order: "Add to Cart" first, then "Order Now"
+*/
+.booking-actions {
+    margin-bottom: 15px;
+}
+
+.booking-actions form {
+    margin: 10px 0;
+}
+
+.booking-actions form:first-child {
+    margin-top: 0;
+}
+
+.btn-book {
+    display: block;
+    width: 100%;
+    padding: 14px 20px;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    text-align: center;
+    text-decoration: none;
+    margin: 10px 0;
+    transition: all 0.2s;
+}
+
+.btn-book:first-child {
+    margin-top: 0;
+}
+
+.btn-book:last-child {
+    margin-bottom: 0;
+}
+
+.btn-login {
+    background: #212529;
+    color: #FFFFFF;
+}
+
+.btn-login:hover {
+    background: #343A40;
+}
+
+.btn-cart {
+    background: #E9ECEF;
+    color: #212529;
+}
+
+.btn-cart:hover {
+    background: #DEE2E6;
+}
+
+.btn-order {
+    background: #007BFF;
+    color: #FFFFFF;
+}
+
+.btn-order:hover {
+    background: #0056b3;
+}
+
+.btn-edit {
+    background: #6C757D;
+    color: #FFFFFF;
+}
+
+.btn-edit:hover {
+    background: #5A6268;
+}
+
+/* In Cart - Disabled state */
+.btn-in-cart {
+    background: #D4EDDA;
+    color: #155724;
+    cursor: default;
+}
+
+.btn-in-cart.disabled {
+    pointer-events: none;
+}
+
+/* Contact Freelancer */
+.contact-freelancer {
+    padding-top: 15px;
+    border-top: 1px solid #DEE2E6;
+}
+
+.btn-contact {
+    display: block;
+    width: 100%;
+    padding: 12px 20px;
+    background: transparent;
+    border: 2px solid #e2e8f0;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 500;
+    color: #64748b;
+    text-align: center;
+    text-decoration: none;
+    transition: all 0.2s;
+}
+
+.btn-contact:hover {
+    border-color: #007BFF;
+    color: #007BFF;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+    .service-detail-layout {
+        grid-template-columns: 1fr;
+    }
+    
+    .booking-sidebar {
+        position: static;
+    }
+    
+    .booking-card {
+        max-width: 400px;
+    }
+}
+
+@media (max-width: 768px) {
+    .main-image-container {
+        height: 280px;
+    }
+    
+    .service-title {
+        font-size: 22px;
+    }
+    
+    .freelancer-card {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+    
+    .booking-card {
+        max-width: 100%;
+    }
+    
+    .price-value {
+        font-size: 28px;
+    }
+}

@@ -1,0 +1,227 @@
+
+
+
+.file-container,
+.file-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    background: #ffffff;
+    border: 1px solid #DEE2E6;
+    padding: 15px;
+    border-radius: 6px;
+    margin-bottom: 10px;
+    transition: box-shadow 0.2s ease;
+}
+
+.file-container:hover,
+.file-item:hover {
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.file-container:last-child,
+.file-item:last-child {
+    margin-bottom: 0;
+}
+
+
+.file-icon {
+    width: 45px;
+    height: 45px;
+    min-width: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 6px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    flex-shrink: 0;
+}
+
+
+.file-icon[data-type="pdf"],
+.file-icon.file-pdf,
+[data-file-ext="pdf"] .file-icon {
+    color: #DC3545;
+    background: #F8D7DA;
+    border: 2px solid #DC3545;
+}
+.file-icon[data-type="pdf"]::after,
+.file-icon.file-pdf::after {
+    content: "PDF";
+}
+
+
+.file-icon[data-type="doc"],
+.file-icon[data-type="docx"],
+.file-icon.file-doc,
+.file-icon.file-docx,
+[data-file-ext="doc"] .file-icon,
+[data-file-ext="docx"] .file-icon {
+    color: #007BFF;
+    background: #D1ECF1;
+    border: 2px solid #007BFF;
+}
+.file-icon[data-type="doc"]::after,
+.file-icon[data-type="docx"]::after,
+.file-icon.file-doc::after,
+.file-icon.file-docx::after {
+    content: "DOC";
+}
+
+
+.file-icon[data-type="jpg"],
+.file-icon[data-type="jpeg"],
+.file-icon[data-type="png"],
+.file-icon[data-type="gif"],
+.file-icon.file-jpg,
+.file-icon.file-jpeg,
+.file-icon.file-png,
+.file-icon.file-gif,
+.file-icon.file-image,
+[data-file-ext="jpg"] .file-icon,
+[data-file-ext="jpeg"] .file-icon,
+[data-file-ext="png"] .file-icon,
+[data-file-ext="gif"] .file-icon {
+    color: #28A745;
+    background: #D4EDDA;
+    border: 2px solid #28A745;
+}
+.file-icon[data-type="jpg"]::after,
+.file-icon[data-type="jpeg"]::after,
+.file-icon[data-type="png"]::after,
+.file-icon[data-type="gif"]::after,
+.file-icon.file-jpg::after,
+.file-icon.file-jpeg::after,
+.file-icon.file-png::after,
+.file-icon.file-gif::after,
+.file-icon.file-image::after {
+    content: "IMG";
+}
+
+
+.file-icon[data-type="zip"],
+.file-icon[data-type="rar"],
+.file-icon.file-zip,
+.file-icon.file-rar,
+.file-icon.file-archive,
+[data-file-ext="zip"] .file-icon,
+[data-file-ext="rar"] .file-icon {
+    color: #6F42C1;
+    background: #E2D9F3;
+    border: 2px solid #6F42C1;
+}
+.file-icon[data-type="zip"]::after,
+.file-icon[data-type="rar"]::after,
+.file-icon.file-zip::after,
+.file-icon.file-rar::after,
+.file-icon.file-archive::after {
+    content: "ZIP";
+}
+
+
+.file-icon[data-type="file"],
+.file-icon[data-type="txt"],
+.file-icon[data-type="unknown"],
+.file-icon.file-generic,
+.file-icon.file-txt,
+.file-icon:not([data-type]):not(.file-pdf):not(.file-doc):not(.file-docx):not(.file-jpg):not(.file-jpeg):not(.file-png):not(.file-gif):not(.file-zip):not(.file-rar):not(.file-image):not(.file-archive) {
+    color: #6C757D;
+    background: #E9ECEF;
+    border: 2px solid #6C757D;
+}
+.file-icon[data-type="file"]::after,
+.file-icon[data-type="txt"]::after,
+.file-icon[data-type="unknown"]::after,
+.file-icon.file-generic::after,
+.file-icon.file-txt::after {
+    content: "FILE";
+}
+
+
+.file-info {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    min-width: 0; 
+    flex: 1;
+}
+
+
+.file-name {
+    font-size: 16px;
+    font-weight: 600;
+    color: #212529;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.file-name a {
+    color: #212529;
+    text-decoration: none;
+}
+
+.file-name a:hover {
+    text-decoration: underline;
+}
+
+
+.file-size {
+    font-size: 14px;
+    color: #6C757D;
+}
+
+
+.file-date {
+    font-size: 13px;
+    color: #ADB5BD;
+}
+
+
+.files-empty,
+.no-files-message {
+    font-size: 14px;
+    color: #6C757D;
+    text-align: center;
+    padding: 20px;
+    background: #F8F9FA;
+    border: 1px dashed #DEE2E6;
+    border-radius: 6px;
+}
+
+
+.files-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+
+@media (max-width: 480px) {
+    .file-container,
+    .file-item {
+        padding: 12px;
+        gap: 12px;
+    }
+    
+    .file-icon {
+        width: 40px;
+        height: 40px;
+        min-width: 40px;
+        font-size: 10px;
+    }
+    
+    .file-name {
+        font-size: 14px;
+    }
+    
+    .file-size {
+        font-size: 13px;
+    }
+    
+    .file-date {
+        font-size: 12px;
+    }
+}

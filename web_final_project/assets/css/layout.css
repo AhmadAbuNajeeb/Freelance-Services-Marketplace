@@ -1,0 +1,169 @@
+
+
+
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #1e293b;
+    color: white;
+    padding: 15px 30px;
+    gap: 20px;
+}
+
+
+.logo {
+    flex-shrink: 0;
+}
+
+.logo a {
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.logo a:hover {
+    color: #007BFF;
+}
+
+
+
+
+.wrapper {
+    width: 100%;
+    max-width: 100%;
+}
+
+
+.container {
+    display: flex;
+    min-height: calc(100vh - 120px);
+}
+
+
+.navigation,
+.sidebar {
+    width: 15%;
+    min-width: 180px;
+    max-width: 250px;
+    background: #f1f5f9;
+    padding: 20px;
+    flex-shrink: 0;
+}
+
+
+.main-content,
+.content {
+    flex: 1;
+    padding: 30px;
+    min-width: 0; 
+}
+
+
+.sidebar-right {
+    width: 25%;
+    min-width: 200px;
+    max-width: 300px;
+    background: #f8fafc;
+    padding: 20px;
+    flex-shrink: 0;
+}
+
+
+.container.two-column .content {
+    width: 85%;
+}
+
+
+.container.three-column .content {
+    flex: 1;
+}
+
+
+.footer {
+    background-color: #0f172a;
+    color: #e5e7eb;
+    padding: 25px 30px;
+    text-align: center;
+    width: 100%;
+}
+
+.footer-content {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+
+.footer-content p {
+    margin: 0 0 15px 0;
+    font-size: 14px;
+    color: #94a3b8;
+}
+
+
+.footer-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px 20px;
+}
+
+
+.footer-links a {
+    color: #93c5fd;
+    text-decoration: none;
+    font-size: 14px;
+    padding: 5px 10px;
+    border-radius: 4px;
+    transition: all 0.2s;
+}
+
+.footer-links a:hover {
+    color: #bfdbfe;
+    text-decoration: underline;
+    background-color: rgba(147, 197, 253, 0.1);
+}
+
+
+.footer-links a:not(:last-child)::after {
+    content: '';
+}
+
+
+@media (max-width: 992px) {
+    .header {
+        flex-wrap: wrap;
+        padding: 15px 20px;
+    }
+    
+    .container {
+        flex-direction: column;
+    }
+    
+    .sidebar {
+        width: 100%;
+        max-width: none;
+        min-width: auto;
+    }
+    
+    .sidebar-right {
+        width: 100%;
+        max-width: none;
+        min-width: auto;
+    }
+    
+    .content {
+        width: 100%;
+    }
+}
+
+@media (max-width: 768px) {
+    .header {
+        gap: 15px;
+    }
+    
+    .logo a {
+        font-size: 18px;
+    }
+}

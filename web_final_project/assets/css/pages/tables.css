@@ -1,0 +1,189 @@
+
+
+
+.table-container {
+    background: #ffffff;
+    border: 1px solid #DEE2E6;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+    max-height: 70vh;
+    overflow-y: auto;
+}
+
+
+table,
+.data-table,
+.services-table,
+.cart-table,
+.orders-table {
+    width: 100%;
+    border-collapse: collapse;
+    border: 1px solid #DEE2E6;
+}
+
+
+thead {
+    background: #F8F9FA;
+    color: #212529;
+}
+
+thead th {
+    padding: 12px;
+    text-align: center;
+    font-weight: 600;
+    font-size: 13px;
+    color: #212529;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    border-bottom: 2px solid #DEE2E6;
+    
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background: #F8F9FA;
+}
+
+
+.table-container thead th {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+
+tbody tr {
+    border-bottom: 1px solid #DEE2E6;
+    transition: background-color 0.2s ease;
+}
+
+
+tbody tr:nth-child(even) {
+    background-color: #FFFFFF;
+}
+
+
+tbody tr:nth-child(odd) {
+    background-color: #F8F9FA;
+}
+
+
+tbody tr:hover {
+    background-color: #E7F3FF;
+}
+
+
+tbody tr:last-child {
+    border-bottom: none;
+}
+
+
+td {
+    padding: 10px;
+    vertical-align: middle;
+    font-size: 14px;
+    color: #212529;
+}
+
+
+td.text-center,
+th.text-center {
+    text-align: center;
+}
+
+td.text-right,
+th.text-right {
+    text-align: right;
+}
+
+td.text-left,
+th.text-left {
+    text-align: left;
+}
+
+
+.table-link,
+.service-link,
+.order-link,
+.reference-link {
+    color: #0056b3;
+    text-decoration: none;
+    font-weight: 600;
+    padding: 4px 8px;
+    border-radius: 4px;
+    background-color: #f0f9ff;
+    border: 1px solid #bae6fd;
+    display: inline-block;
+    transition: all 0.2s;
+}
+
+.table-link:hover,
+.service-link:hover,
+.order-link:hover,
+.reference-link:hover {
+    background-color: #e0f2fe;
+    border-color: #7dd3fc;
+    color: #0284c7;
+}
+
+
+.service-id,
+.order-id,
+.reference-id {
+    font-family: 'Courier New', monospace;
+    font-size: 13px;
+    color: #0369a1;
+    background: #e0f2fe;
+    padding: 4px 10px;
+    border-radius: 4px;
+    display: inline-block;
+    font-weight: 600;
+}
+
+
+.td-actions {
+    white-space: nowrap;
+}
+
+.td-actions .btn-action {
+    padding: 6px 12px;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: 500;
+    text-decoration: none;
+    display: inline-block;
+    margin: 2px;
+    border: none;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+
+.table-empty {
+    text-align: center;
+    padding: 60px 20px;
+    color: #64748b;
+}
+
+.table-empty p {
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+
+
+@media (max-width: 768px) {
+    .table-container {
+        max-height: none;
+        overflow-x: auto;
+    }
+    
+    thead th {
+        font-size: 11px;
+        padding: 10px 8px;
+    }
+    
+    td {
+        font-size: 13px;
+        padding: 10px 8px;
+    }
+}

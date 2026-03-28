@@ -1,0 +1,36 @@
+
+
+.student-container {
+    max-width: 700px;
+    margin: 80px auto;
+    padding: 28px;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    background: #ffffff;
+    box-shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
+}
+
+.student-container h1 {
+    margin-bottom: 16px;
+    color: #0f172a;
+}
+
+.student-container .info {
+    margin-bottom: 18px;
+    color: #334155;
+    line-height: 1.6;
+}
+
+.student-container a {
+    display: inline-block;
+    margin-top: 6px;
+    color: #0f172a;
+    background: #007BFF;
+    padding: 10px 14px;
+    border-radius: 8px;
+    text-decoration: none;
+}
+
+.student-container a:hover {
+    filter: brightness(0.95);
+}

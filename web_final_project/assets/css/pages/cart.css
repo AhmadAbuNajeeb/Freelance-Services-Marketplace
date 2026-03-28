@@ -1,0 +1,584 @@
+/* Shopping Cart Page Styles */
+
+/* Alert Messages */
+.alert {
+    padding: 15px 20px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    font-weight: 500;
+}
+
+.alert-success {
+    background: #dcfce7;
+    border: 2px solid #28A745;
+    color: #166534;
+}
+
+.alert-error {
+    background: #fee2e2;
+    border: 2px solid #ef4444;
+    color: #991b1b;
+}
+
+.alert-warning {
+    background: #fef3c7;
+    border: 2px solid #FFD700;
+    color: #92400e;
+}
+
+/* ========================================
+   EMPTY CART STATE
+   Requirements:
+   - Text-align: center
+   - Padding: 60px 20px
+   - Background: #F8F9FA
+   - Border-radius: 8px
+   - Icon: Large, gray
+   - Message: font-size 24px
+   - Button: Primary, centered
+   ======================================== */
+.empty-cart {
+    text-align: center;
+    padding: 60px 20px;
+    background: #F8F9FA;
+    border-radius: 8px;
+    border: 2px dashed #DEE2E6;
+    margin-bottom: 40px;
+}
+
+.empty-cart-icon {
+    font-size: 80px;
+    margin-bottom: 20px;
+    color: #6C757D;
+    opacity: 0.5;
+}
+
+.empty-cart h2 {
+    font-size: 24px;
+    color: #212529;
+    margin: 0 0 10px 0;
+}
+
+.empty-cart p {
+    color: #6C757D;
+    margin: 0 0 25px 0;
+}
+
+.btn-browse {
+    display: inline-block;
+    padding: 14px 30px;
+    background: #007BFF;
+    color: #FFFFFF;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 16px;
+    transition: background 0.2s;
+}
+
+.btn-browse:hover {
+    background: #0056b3;
+}
+
+/* ========================================
+   RECENTLY VIEWED SECTION
+   Requirements:
+   - Heading: "Recently Viewed Services"
+   - Display: Up to 4 service cards
+   - Same styling as browse page cards
+   - Horizontal layout or grid
+   ======================================== */
+.recently-viewed {
+    margin-top: 40px;
+}
+
+.recently-viewed h2 {
+    font-size: 20px;
+    color: #212529;
+    margin: 0 0 20px 0;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #DEE2E6;
+}
+
+.recently-viewed-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+/* ========================================
+   SERVICE CARDS (for recently viewed)
+   Same styling as browse page cards
+   ======================================== */
+.recently-viewed .service-card {
+    background: #FFFFFF;
+    border: 1px solid #DEE2E6;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+    display: flex;
+    flex-direction: column;
+}
+
+.recently-viewed .service-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    border-color: #007BFF;
+}
+
+.recently-viewed .service-card .card-image {
+    display: block;
+    height: 200px;
+    overflow: hidden;
+    border-radius: 8px 8px 0 0;
+}
+
+.recently-viewed .service-card .card-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.recently-viewed .service-card:hover .card-image img {
+    transform: scale(1.05);
+}
+
+.recently-viewed .service-card .card-body {
+    padding: 15px;
+    flex: 1;
+}
+
+.recently-viewed .service-card .card-category {
+    font-size: 13px;
+    color: #6C757D;
+    font-weight: 500;
+    margin-bottom: 10px;
+}
+
+.recently-viewed .service-card .card-title {
+    font-size: 18px;
+    font-weight: 600;
+    margin: 0 0 10px 0;
+    line-height: 1.4;
+}
+
+.recently-viewed .service-card .card-title a {
+    color: #212529;
+    text-decoration: none;
+}
+
+.recently-viewed .service-card .card-title a:hover {
+    color: #007BFF;
+    text-decoration: underline;
+}
+
+.recently-viewed .service-card .card-freelancer {
+    font-size: 14px;
+    color: #6C757D;
+    margin: 0;
+}
+
+.recently-viewed .service-card .card-footer {
+    padding: 12px 15px;
+    border-top: 1px solid #DEE2E6;
+    background: #F8F9FA;
+}
+
+.recently-viewed .service-card .card-price {
+    font-size: 20px;
+    font-weight: 700;
+    color: #28A745;
+}
+
+/* ========================================
+   TWO-COLUMN LAYOUT
+   Requirements:
+   - Main Area (Left): 65-70% width
+   - Summary Sidebar (Right): 30-35% width
+   ======================================== */
+.cart-layout {
+    display: grid;
+    grid-template-columns: 70% 30%;
+    gap: 30px;
+    align-items: start;
+}
+
+/* Cart Items Table */
+.cart-items {
+    background: #FFFFFF;
+    border-radius: 10px;
+    border: 1px solid #DEE2E6;
+    overflow: hidden;
+}
+
+.cart-table-wrapper {
+    overflow-x: auto;
+    max-height: 70vh;
+    overflow-y: auto;
+}
+
+/* ========================================
+   CART TABLE
+   Same specifications as My Services table:
+   - Sticky header
+   - Background: #F8F9FA
+   - Text color: #212529
+   - Alternating rows
+   - Hover: #E7F3FF
+   ======================================== */
+.cart-table {
+    width: 100%;
+    border-collapse: collapse;
+    border: 1px solid #DEE2E6;
+}
+
+.cart-table thead {
+    background: #F8F9FA;
+    color: #212529;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.cart-table th {
+    padding: 12px;
+    text-align: center;
+    font-weight: 600;
+    font-size: 13px;
+    color: #212529;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    white-space: nowrap;
+    border-bottom: 2px solid #DEE2E6;
+    background: #F8F9FA;
+}
+
+.cart-table td {
+    padding: 10px;
+    vertical-align: middle;
+    border-bottom: 1px solid #DEE2E6;
+}
+
+/* Alternating row colors - Even: #FFFFFF, Odd: #F8F9FA */
+.cart-table tbody tr:nth-child(even) {
+    background-color: #FFFFFF;
+}
+
+.cart-table tbody tr:nth-child(odd) {
+    background-color: #F8F9FA;
+}
+
+/* Row hover effect - #E7F3FF (light blue) */
+.cart-table tbody tr:hover {
+    background: #E7F3FF;
+}
+
+.cart-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+/* Column Widths */
+.col-service {
+    min-width: 280px;
+}
+
+.col-category {
+    min-width: 120px;
+}
+
+.col-delivery,
+.col-revisions {
+    min-width: 80px;
+    text-align: center;
+}
+
+.col-price {
+    min-width: 80px;
+    text-align: right;
+}
+
+.col-action {
+    min-width: 60px;
+    text-align: center;
+}
+
+/* Service Info in Table */
+.service-info {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+/* Thumbnail Size: 100px × 75px */
+.service-thumbnail {
+    flex-shrink: 0;
+    width: 100px;
+    height: 75px;
+    border-radius: 6px;
+    overflow: hidden;
+    border: 1px solid #DEE2E6;
+}
+
+.service-thumbnail img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.service-details {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.service-title {
+    font-weight: 600;
+    color: #1e293b;
+    text-decoration: none;
+    line-height: 1.3;
+}
+
+.service-title:hover {
+    color: #007BFF;
+}
+
+.service-freelancer {
+    font-size: 13px;
+    color: #64748b;
+    text-decoration: none;
+}
+
+.service-freelancer:hover {
+    color: #007BFF;
+}
+
+/* Category Badge */
+.category-badge {
+    display: inline-block;
+    padding: 4px 8px;
+    background: #f1f5f9;
+    border-radius: 4px;
+    font-size: 12px;
+    color: #475569;
+}
+
+/* Price Column */
+.col-price {
+    font-weight: 600;
+    color: #1e293b;
+    font-size: 15px;
+}
+
+/* Remove Button */
+.remove-form {
+    margin: 0;
+}
+
+.btn-remove {
+    width: 32px;
+    height: 32px;
+    border: none;
+    background: #fee2e2;
+    color: #dc2626;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 18px;
+    font-weight: bold;
+    line-height: 1;
+    transition: all 0.2s;
+}
+
+.btn-remove:hover {
+    background: #dc2626;
+    color: #ffffff;
+}
+
+/* Cart Actions */
+.cart-actions {
+    padding: 16px;
+    border-top: 1px solid #e2e8f0;
+    background: #f8fafc;
+}
+
+.btn-continue {
+    display: inline-block;
+    padding: 10px 20px;
+    background: transparent;
+    color: #007BFF;
+    border: 2px solid #007BFF;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 500;
+    transition: all 0.2s;
+}
+
+.btn-continue:hover {
+    background: #007BFF;
+    color: #0f172a;
+}
+
+/* ========================================
+   ORDER SUMMARY SIDEBAR
+   Requirements:
+   - Position: Sticky (top: 20px)
+   - White background
+   - Border: 1px solid #DEE2E6
+   - Border-radius: 8px
+   - Padding: 20px
+   - Box-shadow: 0 2px 8px rgba(0,0,0,0.1)
+   ======================================== */
+.order-summary {
+    position: sticky;
+    top: 20px;
+}
+
+.summary-card {
+    background: #FFFFFF;
+    border: 1px solid #DEE2E6;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.summary-card h2 {
+    font-size: 16px;
+    font-weight: 700;
+    color: #212529;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin: 0 0 20px 0;
+    padding-bottom: 15px;
+    border-bottom: 2px solid #DEE2E6;
+}
+
+.summary-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 0;
+}
+
+.summary-label {
+    color: #6C757D;
+    font-size: 14px;
+}
+
+.summary-value {
+    font-weight: 500;
+    color: #212529;
+}
+
+.summary-divider {
+    height: 1px;
+    background: #DEE2E6;
+    margin: 12px 0;
+}
+
+/* Total - Bold, larger font */
+.summary-total {
+    padding: 12px 0;
+}
+
+.summary-total .summary-label {
+    font-weight: 700;
+    color: #212529;
+    font-size: 16px;
+}
+
+.summary-total .summary-value {
+    font-weight: 700;
+    color: #212529;
+    font-size: 20px;
+}
+
+/* Checkout Button - Full width, large, primary color, margin-top 20px */
+.btn-checkout {
+    display: block;
+    width: 100%;
+    padding: 16px 20px;
+    background: #007BFF;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s;
+    margin-top: 20px;
+}
+
+.btn-checkout:hover {
+    background: #0056b3;
+}
+
+.summary-note {
+    margin: 15px 0 0 0;
+    text-align: center;
+    color: #94a3b8;
+}
+
+.summary-note small {
+    font-size: 12px;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+    .cart-layout {
+        grid-template-columns: 1fr;
+    }
+    
+    .order-summary {
+        position: static;
+    }
+    
+    .summary-card {
+        max-width: 400px;
+    }
+}
+
+@media (max-width: 768px) {
+    .recently-viewed-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .service-info {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+    
+    .service-thumbnail {
+        width: 80px;
+        height: 60px;
+    }
+    
+    .cart-table th,
+    .cart-table td {
+        padding: 12px 10px;
+    }
+    
+    .col-category {
+        display: none;
+    }
+}
+
+@media (max-width: 480px) {
+    .recently-viewed-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .empty-cart {
+        padding: 40px 15px;
+    }
+    
+    .empty-cart-icon {
+        font-size: 60px;
+    }
+    
+    .col-delivery,
+    .col-revisions {
+        display: none;
+    }
+}

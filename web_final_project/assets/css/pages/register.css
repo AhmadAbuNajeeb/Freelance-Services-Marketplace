@@ -1,0 +1,170 @@
+
+
+.registration-form {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.form-section {
+    background: #f8f9fa;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    border: 1px solid #dee2e6;
+}
+
+.form-section h2 {
+    margin-top: 0;
+    margin-bottom: 15px;
+    font-size: 18px;
+    color: #212529;
+    border-bottom: 2px solid #007BFF;
+    padding-bottom: 8px;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 600;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #DEE2E6;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+.form-group input.error,
+.form-group select.error,
+.form-group textarea.error {
+    border: 2px solid #dc3545;
+    background-color: #fff5f5;
+}
+
+.form-group textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+.form-group .required {
+    color: red;
+}
+
+.form-group small {
+    display: block;
+    margin-top: 3px;
+    color: #6c757d;
+    font-size: 12px;
+}
+
+.radio-group,
+.checkbox-group {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.radio-group label,
+.checkbox-group label {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-weight: normal;
+}
+
+.radio-group.error input,
+.checkbox-group.error input {
+    outline: 2px solid #dc3545;
+}
+
+.error-messages {
+    background: #fee;
+    border: 2px solid #dc3545;
+    padding: 15px;
+    border-radius: 4px;
+    margin-bottom: 20px;
+}
+
+.error-messages ul {
+    margin: 0;
+    padding-left: 20px;
+}
+
+.error-messages li {
+    color: #c00;
+}
+
+.success-message {
+    background: #d4edda;
+    border: 2px solid #28a745;
+    padding: 20px;
+    border-radius: 4px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.success-message h2 {
+    color: #155724;
+    margin: 0 0 10px 0;
+}
+
+.success-message p {
+    color: #155724;
+    margin: 0;
+}
+
+
+.registration-form .form-actions {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    margin-top: 25px;
+    padding-top: 20px;
+    border-top: 1px solid #dee2e6;
+}
+
+.registration-form .form-actions .btn-secondary {
+    background-color: #f1f5f9;
+    color: #475569;
+    border: 1px solid #cbd5e1;
+    padding: 12px 24px;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: 600;
+    text-decoration: none;
+    min-width: 120px;
+    text-align: center;
+}
+
+.registration-form .form-actions .btn-secondary:hover {
+    background-color: #e2e8f0;
+}
+
+.btn-submit {
+    background: #007BFF;
+    color: #0f172a;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 600;
+    min-width: 160px;
+}
+
+.btn-submit:hover {
+    background: #0056b3;
+}
+
+.form-footer {
+    margin-top: 20px;
+    text-align: center;
+}
